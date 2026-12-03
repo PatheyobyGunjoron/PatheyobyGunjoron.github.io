@@ -17,11 +17,11 @@
 | আমাদের সম্পর্কে, গোপনীয়তা নীতি, শর্তাবলি, কপিরাইট, দায়মুক্তি, ডেটা মুছে ফেলা, লাইসেন্স | `/patheyo/about/`, `/privacy/`, `/terms/`, `/copyright/`, `/disclaimer/`, `/delete-account/`, `/licenses/` |
 | অ্যাডমিন | `/patheyo/admin/` |
 
-Google Play-তে দিতে চাইলে: Privacy Policy URL = `https://patheyobygunjoron.github.io/patheyo/privacy/`, Data deletion URL = `https://patheyobygunjoron.github.io/patheyo/delete-account/`।
+Google Play-তে দিতে চাইলে: Privacy Policy URL = `https://patheyo.gunjoron.com/patheyo/privacy/`, Data deletion URL = `https://patheyo.gunjoron.com/patheyo/delete-account/`।
 
 ## অ্যাপ থেকে যোগাযোগ পেজ খোলা
 ```
-https://patheyobygunjoron.github.io/patheyo/contact/?from=app&app=3.0.0&device=SM-A155F&android=14&type=bug
+https://patheyo.gunjoron.com/patheyo/contact/?from=app&app=3.0.0&device=SM-A155F&android=14&type=bug
 ```
 `app`, `device`, `android` দিলে বার্তার সাথে সেগুলো নিজে থেকে যুক্ত হয় (অ্যাডমিনে দেখা যায়)। অ্যাপ **Patheyo_v273**-এ এটি যুক্ত করা আছে: অ্যাপের "যোগাযোগ ও সহায়তা" পপআপে "বার্তা পাঠান / মতামত দিন / সমস্যা জানান" বাটন আসে, যা ঠিক এই লিংক খোলে।
 
@@ -86,7 +86,7 @@ Body: {"p_installation":"<random UUID>","p_version":"1.6.0","p_version_code":6,"
 একবার রিপোতে Actions ট্যাব → "Update releases.json" → Run workflow চালিয়ে নিন।
 
 ## SEO পরবর্তী ধাপ
-Google Search Console-এ সাইট যোগ করুন (URL prefix: https://patheyobygunjoron.github.io/), `sitemap.xml` জমা দিন এবং "URL পরিদর্শন → ইনডেক্সের অনুরোধ" দিন।
+Google Search Console-এ সাইট যোগ করুন (URL prefix: https://patheyo.gunjoron.com/), `sitemap.xml` জমা দিন এবং "URL পরিদর্শন → ইনডেক্সের অনুরোধ" দিন।
 
 ## ফোল্ডার
 - `fonts/` — ব্র্যান্ড ফন্ট Noto Serif by Gunjoron (Light–ExtraBold, সাবসেট woff2): সব বাংলা লেখা ও বাংলা/ইংরেজি সংখ্যা এই ফন্টে; ইংরেজি অক্ষর Plus Jakarta Sans

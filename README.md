@@ -2,7 +2,7 @@
 
 পাথেয় — চিরস্থায়ী সফরের পরম সঙ্গী। বিনামূল্যে বাংলা ইসলামিক অ্যান্ড্রয়েড অ্যাপ: নামাজের সময়সূচি ও আজান, তিন ক্যালেন্ডার, কুরআন শরিফ, হাদিস, দোয়া, আমলের রিপোর্ট, কিবলা কম্পাস, ডিজিটাল তাসবিহ ও হোম স্ক্রিন উইজেট।
 
-**ওয়েবসাইট:** https://patheyobygunjoron.github.io/
+**ওয়েবসাইট:** https://patheyo.gunjoron.com/
 
 <!-- এই অংশ প্রতিটি রিলিজের পর GitHub Action নিজে থেকে লেখে (.github/scripts/seo_sync.py) — হাতে বদলাবেন না -->
 ## সর্বশেষ ভার্সন: v3.5.0
@@ -13,7 +13,7 @@
 | প্রকাশ | ২৮ নভেম্বর, ২০২৬ (2026-11-28) |
 | সাইজ | 8.6 MB |
 | প্ল্যাটফর্ম | Android (APK), বিনামূল্যে |
-| ডাউনলোড | [https://patheyobygunjoron.github.io/#download](https://patheyobygunjoron.github.io/#download) |
+| ডাউনলোড | [https://patheyo.gunjoron.com/#download](https://patheyo.gunjoron.com/#download) |
 
 ### এই ভার্সনে নতুন
 

@@ -1,6 +1,6 @@
 // শুধু পাবলিক তথ্য। service_role key কখনো এখানে দেবেন না।
 window.PATHEYO={
-  SITE_URL:"https://patheyobygunjoron.github.io",
+  SITE_URL:"https://patheyo.gunjoron.com",
   GITHUB_REPO:"PatheyobyGunjoron/PatheyobyGunjoron.github.io", // GitHub Releases থেকে ভার্সন ও ডাউনলোড সংখ্যা আসে
   APP_PACKAGE:"com.gunjoron.patheyo",   // অ্যাপের package নাম — "অ্যাপ আপডেট করুন" অ্যাপের নিজের আপডেটার খোলে
   APP_SCHEME:"patheyo", // অ্যাপের ডিপ-লিংক স্কিম (patheyo://update)

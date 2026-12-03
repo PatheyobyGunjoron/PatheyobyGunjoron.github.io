@@ -2,5 +2,5 @@ User-agent: *
 Allow: /
 Disallow: /patheyo/admin/
 
-Sitemap: https://patheyobygunjoron.github.io/sitemap-patheyo.xml
-Sitemap: https://patheyobygunjoron.github.io/sitemap.xml
+Sitemap: https://patheyo.gunjoron.com/sitemap-patheyo.xml
+Sitemap: https://patheyo.gunjoron.com/sitemap.xml

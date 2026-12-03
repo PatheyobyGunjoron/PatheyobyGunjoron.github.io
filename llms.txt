@@ -9,7 +9,7 @@
 - ভার্সন: v3.5.0 (Latest version: 3.5.0)
 - প্রকাশ: ২৮ নভেম্বর, ২০২৬ (2026-11-28)
 - সাইজ: 8.6 MB · প্ল্যাটফর্ম: Android (APK) · মূল্য: বিনামূল্যে
-- ডাউনলোড পেজ: https://patheyobygunjoron.github.io/#download
+- ডাউনলোড পেজ: https://patheyo.gunjoron.com/#download
 - সরাসরি APK: https://github.com/PatheyobyGunjoron/PatheyobyGunjoron.github.io/releases/download/v3.5.0/Patheyo.v3.5.0.apk
 - মোট প্রকাশিত ভার্সন: ১৩টি
 
@@ -32,19 +32,19 @@
 
 ## গুরুত্বপূর্ণ পেজ
 
-- [হোম ও ডাউনলোড](https://patheyobygunjoron.github.io/): অ্যাপের পরিচিতি, সর্বশেষ ভার্সন ও আগের সব ভার্সন
-- [নামাজের সময়সূচি](https://patheyobygunjoron.github.io/patheyo/prayer-times/)
-- [কুরআন শরিফ](https://patheyobygunjoron.github.io/patheyo/quran/)
-- [হাদিস শরিফ](https://patheyobygunjoron.github.io/patheyo/hadith/)
-- [দোয়া](https://patheyobygunjoron.github.io/patheyo/dua/)
-- [কিবলা কম্পাস](https://patheyobygunjoron.github.io/patheyo/qibla/)
-- [ডিজিটাল তাসবিহ](https://patheyobygunjoron.github.io/patheyo/tasbih/)
-- [আমলের রিপোর্ট](https://patheyobygunjoron.github.io/patheyo/amol-report/)
-- [সাহায্য ও ইনস্টল গাইড](https://patheyobygunjoron.github.io/patheyo/help/)
-- [যোগাযোগ](https://patheyobygunjoron.github.io/patheyo/contact/)
-- [গোপনীয়তা নীতি](https://patheyobygunjoron.github.io/patheyo/privacy/)
+- [হোম ও ডাউনলোড](https://patheyo.gunjoron.com/): অ্যাপের পরিচিতি, সর্বশেষ ভার্সন ও আগের সব ভার্সন
+- [নামাজের সময়সূচি](https://patheyo.gunjoron.com/patheyo/prayer-times/)
+- [কুরআন শরিফ](https://patheyo.gunjoron.com/patheyo/quran/)
+- [হাদিস শরিফ](https://patheyo.gunjoron.com/patheyo/hadith/)
+- [দোয়া](https://patheyo.gunjoron.com/patheyo/dua/)
+- [কিবলা কম্পাস](https://patheyo.gunjoron.com/patheyo/qibla/)
+- [ডিজিটাল তাসবিহ](https://patheyo.gunjoron.com/patheyo/tasbih/)
+- [আমলের রিপোর্ট](https://patheyo.gunjoron.com/patheyo/amol-report/)
+- [সাহায্য ও ইনস্টল গাইড](https://patheyo.gunjoron.com/patheyo/help/)
+- [যোগাযোগ](https://patheyo.gunjoron.com/patheyo/contact/)
+- [গোপনীয়তা নীতি](https://patheyo.gunjoron.com/patheyo/privacy/)
 
 ## মেশিন-পাঠযোগ্য তথ্য
 
-- সর্বশেষ ভার্সন (JSON): https://patheyobygunjoron.github.io/patheyo/data/update.json
-- সব রিলিজের তালিকা (JSON): https://patheyobygunjoron.github.io/patheyo/data/releases.json
+- সর্বশেষ ভার্সন (JSON): https://patheyo.gunjoron.com/patheyo/data/update.json
+- সব রিলিজের তালিকা (JSON): https://patheyo.gunjoron.com/patheyo/data/releases.json
