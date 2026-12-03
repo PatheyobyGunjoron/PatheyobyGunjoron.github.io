@@ -27,7 +27,7 @@ import re
 import sys
 from datetime import datetime
 
-SITE = "https://patheyobygunjoron.github.io"
+SITE = "https://patheyo.gunjoron.com"
 ROOT = os.getcwd()
 REL = os.path.join(ROOT, "patheyo", "data", "releases.json")
 HOMES = ["index.html", os.path.join("patheyo", "index.html")]
@@ -207,7 +207,7 @@ def update_sitemap(p, I):
         return False
     s = read(p)
     for loc in (f"{SITE}/", f"{SITE}/patheyo/"):
-        s = re.sub(r"(<loc>" + re.escape(loc) + r"</loc>\s*<lastmod>)[^<]*(</lastmod>)", lambda m: m.group(1) + I["date"] + m.group(2), s)
+        s = re.sub(r"(<loc>" + re.escape(loc) + r"</loc>\s*<lastmod>)[^<]*(</lastmod>)", lambda m: m.group(1) + max(I["date"], m.group(0)[len(m.group(1)):-len(m.group(2))].strip()) + m.group(2), s)
     return write_if_changed(p, s)
 
 

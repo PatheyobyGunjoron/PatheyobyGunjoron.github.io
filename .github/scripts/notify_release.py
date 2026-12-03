@@ -35,7 +35,7 @@ ROOT = os.getcwd()
 AUTO_JSON = os.path.join(ROOT, "patheyo", "data", "update.json")     # রিলিজ থেকে অটো তৈরি
 MANUAL_JSON = os.path.join(ROOT, "docs", "update.json")              # হাতে লেখা (ঐচ্ছিক)
 STATE_JSON = os.path.join(ROOT, "patheyo", "data", "notify-state.json")
-LIVE_URL = "https://patheyobygunjoron.github.io/patheyo/data/update.json"
+LIVE_URL = "https://patheyo.gunjoron.com/patheyo/data/update.json"
 TOPIC = "all"
 MAX_AGE_DAYS = 7          # এর চেয়ে পুরনো রিলিজের জন্য অটো-নোটিফিকেশন যাবে না (হাতে FORCE দিলে যাবে)
 MAX_MESSAGE_BYTES = 3800  # FCM সীমা 4096 bytes — নিরাপদ মার্জিন
@@ -129,7 +129,9 @@ def wait_until_live(version, max_seconds=240):
     deadline = time.time() + max_seconds
     while True:
         try:
-            req = urllib.request.Request(f"{LIVE_URL}?t={int(time.time())}", headers={"Cache-Control": "no-cache"})
+            req = urllib.request.Request(f"{LIVE_URL}?t={int(time.time())}", headers={"Cache-Control": "no-cache",
+                         # Cloudflare পাইথনের ডিফল্ট পরিচয় (Python-urllib) আটকে দেয় — তাই নিজের পরিচয় দেওয়া হলো
+                         "User-Agent": "Mozilla/5.0 (compatible; PatheyoReleaseBot/1.0; +https://patheyo.gunjoron.com/)"})
             with urllib.request.urlopen(req, timeout=15) as r:
                 got = str(json.loads(r.read().decode("utf-8")).get("versionName", "")).lstrip("vV")
             if got == version:
