@@ -1,6 +1,0 @@
-User-agent: *
-Allow: /
-Disallow: /patheyo/admin/
-
-Sitemap: https://patheyo.gunjoron.com/sitemap-patheyo.xml
-Sitemap: https://patheyo.gunjoron.com/sitemap.xml
