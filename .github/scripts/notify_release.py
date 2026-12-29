@@ -82,10 +82,25 @@ def clip_bytes(s, n):
     return b[: max(0, n - 3)].decode("utf-8", errors="ignore").rstrip() + "..."
 
 
+def phone_part(text):
+    """এক নোটে দুই অ্যাপের অংশ: 📱 শিরোনাম থেকে মোবাইলের, 💻 শিরোনাম থেকে পিসির। ফোনে শুধু মোবাইলের অংশ যায়।"""
+    pc, out = False, []
+    for line in (text or "").split("\n"):
+        head = line.lstrip("#* \t\r").rstrip("* \t\r")
+        bullet = head.startswith(("•", "-"))
+        if head.startswith(("💻", "🖥")) or (not bullet and head.endswith(("(পিসি)", "(কম্পিউটার)"))):
+            pc = True
+        elif head.startswith("📱") or (not bullet and head.endswith(("(মোবাইল)", "(ফোন)"))):
+            pc = False
+        if not pc:
+            out.append(line)
+    return "\n".join(out).strip()
+
+
 def notes_of(info):
     t = info.get("release_notes_text")
     if isinstance(t, str) and t.strip():
-        return t.strip()
+        return phone_part(t)
     arr = info.get("release_notes")
     if isinstance(arr, list):
         return "\n".join(str(x) for x in arr).strip()
