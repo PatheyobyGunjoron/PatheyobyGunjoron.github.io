@@ -1,5 +1,28 @@
 [
   {
+    "tag_name": "v4.0.0",
+    "name": "Patheyo v4.0.0",
+    "draft": false,
+    "prerelease": false,
+    "published_at": "2027-01-01T13:12:35Z",
+    "html_url": "https://github.com/PatheyobyGunjoron/PatheyobyGunjoron.github.io/releases/tag/v4.0.0",
+    "body": "📱 পাথেয় v৪.০.০: মোবাইল অ্যাপ\r\n\r\n✨ নতুন আপডেট\r\n\r\n📲 শর্টকাট\r\n• হোম স্ক্রিনে অ্যাপের আইকন চেপে ধরলে নামাজের সময়, কুরআন, তাসবিহ ও কিবলা সরাসরি খোলা যায়।\r\n\r\n🎨 সাজানো\r\n• প্রতিদিনের তারিখ-কার্ডের নোটিফিকেশনেও এখন পাথেয়র নিজস্ব রং।\r\n\r\n🔍 খোঁজা\r\n• খোঁজার বাক্সের মাইক চেপে মুখে বললেই খোঁজা যায়, বাংলায় বা আরবিতে।\r\n• ইংরেজিতেও বলে খোঁজা যায়; মাইকের পাশের বোতামে ভাষা বেছে নিন।\r\n\r\n\r\n💻 পাথেয় v৪.০.০: পিসি অ্যাপ\r\n\r\n✨ নতুন আপডেট\r\n\r\n🎨 সাজানো\r\n• ইনস্টলের পাতাগুলো এখন পাথেয়র নিজস্ব রং ও লোগোতে সাজানো।\r\n\r\n🔒 গোপনীয়তা\r\n• কতজন কোন ভার্সন ব্যবহার করছেন তা জানতে অ্যাপ এখন একটি বেনামি আইডি, ভার্সন ও উইন্ডোজের ধরন পাঠায়; নাম, ইমেইল বা অবস্থান পাঠায় না।\r\n\r\n🔍 খোঁজা\r\n• খোঁজার বাক্সের মাইক চেপে বাংলায় বললেই খোঁজা যায়; প্রথমবার ভয়েস নিজে থেকে প্রস্তুত হয়, পরে ইন্টারনেট ছাড়াই চলে (64-bit পিসিতে)।\r\n• আরবি ও ইংরেজিতেও বলে খোঁজা যায় (ইন্টারনেট লাগে); মাইকের পাশের বোতামে ভাষা বেছে নিন।",
+    "assets": [
+      {
+        "name": "Patheyo.4.0.0.apk",
+        "size": 9797195,
+        "download_count": 0,
+        "browser_download_url": "https://github.com/PatheyobyGunjoron/PatheyobyGunjoron.github.io/releases/download/v4.0.0/Patheyo.4.0.0.apk"
+      },
+      {
+        "name": "Patheyo.4.0.0_Windows.exe",
+        "size": 16200399,
+        "download_count": 0,
+        "browser_download_url": "https://github.com/PatheyobyGunjoron/PatheyobyGunjoron.github.io/releases/download/v4.0.0/Patheyo.4.0.0_Windows.exe"
+      }
+    ]
+  },
+  {
     "tag_name": "v3.9.0",
     "name": "Patheyo v3.9.0",
     "draft": false,
@@ -11,13 +34,13 @@
       {
         "name": "Patheyo.3.9.0.apk",
         "size": 9782864,
-        "download_count": 7,
+        "download_count": 16,
         "browser_download_url": "https://github.com/PatheyobyGunjoron/PatheyobyGunjoron.github.io/releases/download/v3.9.0/Patheyo.3.9.0.apk"
       },
       {
         "name": "Patheyo.3.9.0_Windows.exe",
         "size": 11002005,
-        "download_count": 4,
+        "download_count": 10,
         "browser_download_url": "https://github.com/PatheyobyGunjoron/PatheyobyGunjoron.github.io/releases/download/v3.9.0/Patheyo.3.9.0_Windows.exe"
       }
     ]
@@ -57,7 +80,7 @@
       {
         "name": "Patheyo.3.7.0.apk",
         "size": 9720017,
-        "download_count": 65,
+        "download_count": 68,
         "browser_download_url": "https://github.com/PatheyobyGunjoron/PatheyobyGunjoron.github.io/releases/download/v3.7.0/Patheyo.3.7.0.apk"
       }
     ]
